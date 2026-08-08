@@ -98,6 +98,8 @@ const handleLogin = async (rawData) => {
     }
 
     const isPasswordCorrect = checkPassword(rawData.password, user.password);
+    console.log("sssssss ", isPasswordCorrect);
+
     if (!isPasswordCorrect) {
       return {
         EM: "Mật khẩu hoặc tài khoản không đúng",

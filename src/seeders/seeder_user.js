@@ -7,7 +7,7 @@ module.exports = {
       [
         {
           userName: "Nguyen Thanh Thao",
-          email: "admin@gmail.com",
+          email: "admin",
           password:
             "$2a$10$zHwMBVyL3Cbwq8hfEFryJeVaUW45Dxs.KuLUKWf9DAMtTJzp3m5vK", // 1234
           image: "https://via.placeholder.com/150",

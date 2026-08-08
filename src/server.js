@@ -38,7 +38,7 @@ ApiContact(app);
 // ==========================================
 // 4. KHỞI CHẠY SERVER
 // ==========================================
-const PORT = process.env.PORT || 8080;
+const PORT = process.env.PORT || 8082;
 app.listen(PORT, () => {
   console.log(`🚀 app running on port ${PORT}`);
 });
