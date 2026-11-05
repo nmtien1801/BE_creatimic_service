@@ -61,6 +61,8 @@ const nonSecurePaths = [
   /^\/zalo-status$/,
   /^\/upload\/.*/,
   /^\/user-cut-video\/login$/,
+  /^\/lark\/chats/,
+  /^\/lark\/notify/,
 ];
 
 // lấy token từ header Authorization: Bearer <token>

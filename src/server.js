@@ -9,6 +9,7 @@ import authApi from "./router/authApi";
 import ApiUPload from "./router/fileApi";
 import ApiPost from "./router/postApi";
 import ApiContact from "./router/contactApi";
+import LarkApi from "./router/larkApi.js";
 
 const app = express();
 
@@ -34,6 +35,7 @@ authApi(app);
 ApiUPload(app);
 ApiPost(app);
 ApiContact(app);
+LarkApi(app);
 
 // ==========================================
 // 4. KHỞI CHẠY SERVER

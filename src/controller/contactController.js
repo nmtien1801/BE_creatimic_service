@@ -1,4 +1,5 @@
 import contactService from "../service/contactService.js";
+import larkService from "../service/larkService.js";
 
 const handleSendContact = async (req, res) => {
   try {
@@ -26,6 +27,11 @@ const handleSendContact = async (req, res) => {
     const result = await contactService.sendContactEmail(contactData);
 
     if (result.success) {
+      // Gửi thông báo Lark (không chặn luồng chính nếu lỗi)
+      larkService.sendContactNotification(contactData).then((r) => {
+        if (!r.success) console.error("Lark notify failed:", r.error);
+      });
+
       return res.status(200).json({
         EM: "Gửi thông tin liên hệ thành công!",
         EC: 0,
